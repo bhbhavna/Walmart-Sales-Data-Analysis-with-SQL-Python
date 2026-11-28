@@ -4,6 +4,12 @@ End-to-end analysis of **9,969 Walmart retail transactions** across **100 branch
 
 Part of my portfolio → **[bhbhavna.github.io](https://bhbhavna.github.io)**
 
+## Video walkthrough
+
+[![One-minute video walkthrough of the key findings](video/thumbnail.png)](video/walmart_sales_findings.mp4)
+
+A one-minute walkthrough of the findings below: [`video/walmart_sales_findings.mp4`](video/walmart_sales_findings.mp4). It is rendered from the data by [`video/make_video.py`](video/make_video.py), with animated matplotlib scenes joined by ffmpeg crossfades, so every number on screen comes from the same CSV as the analysis.
+
 ---
 
 ## Key findings
@@ -64,6 +70,7 @@ Three categories appear **only in 2019**. That is why 2019 revenue ($308K) looks
 | `walmart_clean_data.csv` | Cleaned dataset (9,969 rows) |
 | `Walmart.csv`, `walmart-10k-sales-datasets.zip` | Raw data |
 | `Requirements.txt` | Python dependencies |
+| `video/` | One-minute video of the findings and the script that renders it |
 
 ## Run it yourself
 
@@ -76,6 +83,8 @@ export MYSQL_PASSWORD=your_password     # macOS / Linux
 
 Open `project.ipynb` and run all cells. Without `MYSQL_PASSWORD` the analysis still runs and only the MySQL load is skipped. With it, the data is loaded into a `walmart_db` database; then run the queries in `MY SQL.sql`.
 
+To rebuild the video, install [ffmpeg](https://ffmpeg.org) and run `python video/make_video.py` (about a minute).
+
 ---
 
-**Tools:** Python (pandas, matplotlib, SQLAlchemy, PyMySQL) · MySQL 8 · Jupyter · VS Code
+**Tools:** Python (pandas, matplotlib, SQLAlchemy, PyMySQL) · MySQL 8 · Jupyter · VS Code · ffmpeg
