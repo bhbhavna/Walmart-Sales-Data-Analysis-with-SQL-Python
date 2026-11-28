@@ -70,7 +70,7 @@ Three categories appear **only in 2019**. That is why 2019 revenue ($308K) looks
 | `walmart_clean_data.csv` | Cleaned dataset (9,969 rows) |
 | `Walmart.csv`, `walmart-10k-sales-datasets.zip` | Raw data |
 | `Requirements.txt` | Python dependencies |
-| `video/` | One-minute video of the findings and the script that renders it |
+| `video/` | One-minute video of the findings (16:9, plus a 4:5 cut for phone feeds) and the script that renders both |
 
 ## Run it yourself
 
@@ -83,7 +83,7 @@ export MYSQL_PASSWORD=your_password     # macOS / Linux
 
 Open `project.ipynb` and run all cells. Without `MYSQL_PASSWORD` the analysis still runs and only the MySQL load is skipped. With it, the data is loaded into a `walmart_db` database; then run the queries in `MY SQL.sql`.
 
-To rebuild the video, install [ffmpeg](https://ffmpeg.org) and run `python video/make_video.py` (about a minute).
+To rebuild the videos, install [ffmpeg](https://ffmpeg.org) and run `python video/make_video.py` (about two minutes; add `--format wide` or `--format portrait` for just one).
 
 ---
 
